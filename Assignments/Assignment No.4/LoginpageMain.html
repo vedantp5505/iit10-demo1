@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Sunbeam Infotech</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.auth-wrap{min-height:62vh;display:grid;place-items:center;padding:45px 18px}
+.auth-box{background:#fff;width:min(430px,100%);padding:30px 35px;border-radius:12px;box-shadow:0 4px 18px #142d4820}
+.auth-box h1{text-align:center;color:#15385d;margin-bottom:5px;font-size:27px}
+.auth-box .muted{text-align:center;margin-bottom:22px}
+.auth-box .register{text-align:center;margin:18px 0 0}
+.auth-box .register a{color:#15385d;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="index.html"><span class="logo-icon">S</span><span><h2>Sunbeam Infotech</h2><p>Empowering Careers Through Technology</p></span></a>
+<nav>
+<a href="index.html">Home</a><a href="about.html">About Us</a><a href="courses.html">Courses</a><a href="admission.html">Admission</a><a href="contact.html">Contact</a><a class="active" href="LoginpageMain.html">Login</a>
+</nav>
+</header>
+<main class="auth-wrap">
+<section class="auth-box">
+<h1>Welcome Back!</h1>
+<p class="muted">Login to your account</p>
+<form onsubmit="alert('Login form submitted. Connect a backend to authenticate users.');return false;">
+<label for="email">Email Address</label>
+<input id="email" type="email" placeholder="Enter your email" required>
+<label for="password">Password</label>
+<input id="password" type="password" placeholder="Enter your password" required>
+<button type="submit">Login</button>
+</form>
+<p class="register">Don't have an account? <a href="Registerpage.html">Register</a></p>
+</section>
+</main>
+<footer><h3>Sunbeam Infotech</h3><p>Address: Pune, Maharashtra, India</p><p>Email: info@sunbeaminfo.in | Phone: +91 20 2440 3095</p><p>© 2026 Sunbeam Infotech. All Rights Reserved.</p></footer>
+</body>
+</html>
